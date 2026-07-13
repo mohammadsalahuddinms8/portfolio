@@ -1,160 +1,271 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammad Salah Uddin - WordPress Developer</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Salah Uddin — WordPress Developer</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Header / Navbar -->
-    <header>
-        <div class="container navbar">
-            <div class="logo">MS.</div>
-            <nav>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact" class="btn-nav">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+<header>
+  <div class="header-inner">
+    <div class="logo"><div class="logo-mark">MS</div>SALAH UDDIN</div>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#blog">Blog</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contacts</a>
+    </nav>
+    <div class="icon-row">
+      <a class="icon-btn" href="#" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+      <a class="icon-btn" href="mailto:hello@salahuddin.dev" aria-label="Email">✉</a>
+    </div>
+  </div>
+</header>
 
-    <!-- Hero Section with Angled Shape -->
-    <section id="home" class="hero">
-        <div class="container hero-container">
-            <div class="hero-text">
-                <h1>Meet Professional <br><span>WordPress Developer.</span></h1>
-                <p>Your vision, my development. Working as a professional WordPress Developer to create modern, fast, and fully secure websites.</p>
-                <div class="hero-btns">
-                    <a href="#contact" class="btn-main">Connect With Me</a>
-                    <a href="#portfolio" class="btn-sub">View Projects</a>
-                </div>
-            </div>
-            <div class="hero-img-box">
-                <!-- আপনার নিজের ছবি এখানে বসাবেন -->
-                <img src="https://via.placeholder.com/350x450" alt="Mohammad Salah Uddin" class="hero-img">
-            </div>
-        </div>
-        <div class="slanted-bottom"></div>
-    </section>
+<div class="hero">
+  <div class="hero-body" id="home">
+    <div>
+      <div class="hero-greet">Hey, my name is</div>
+      <h1 class="hero-name">MOHAMMAD<br>SALAH UDDIN</h1>
+      <div class="title-mark" aria-hidden="true"></div>
+      <div class="hero-role">WordPress Developer</div>
+    </div>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <div class="section-header">
-                <span class="bg-text">SERVICES</span>
-                <h2>WordPress Development Services</h2>
-                <p>I provide high-quality WordPress services tailored to grow your digital presence.</p>
-            </div>
-            
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="icon">💻</div>
-                    <h3>WordPress Development</h3>
-                    <p>Custom themes, plugins, and complete website setups tailored exactly to your business needs.</p>
-                </div>
-                <div class="service-card">
-                    <div class="icon">🔧</div>
-                    <h3>Maintenance & Support</h3>
-                    <p>Keeping your site safe, updated, and running smoothly 24/7 with professional backup and security configurations.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div class="avatar-wrap">
+      <div class="avatar-arch">
+        <svg class="avatar-svg" viewBox="0 0 230 300" preserveAspectRatio="xMidYMax slice">
+          <rect width="230" height="300" fill="#C99A3F"/>
+          <circle cx="115" cy="120" r="58" fill="#0B5D50" opacity="0.9"/>
+          <path d="M115 175 c-55 0 -85 35 -85 80 l0 45 170 0 0 -45 c0 -45 -30 -80 -85 -80 z" fill="#0B5D50" opacity="0.9"/>
+        </svg>
+      </div>
+    </div>
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio">
-        <div class="container">
-            <div class="section-header">
-                <span class="bg-text">PORTFOLIO</span>
-                <h2>WordPress Portfolio Projects</h2>
-            </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-label">Years of experience</div>
+        <div class="stat-value">6+</div>
+      </div>
+      <div>
+        <div class="stat-label">Sites launched</div>
+        <div class="stat-value">140</div>
+      </div>
+      <div>
+        <div class="stat-label">Clients</div>
+        <div class="stat-value">62</div>
+      </div>
+    </div>
+  </div>
+</div>
 
-            <div class="portfolio-grid">
-                <div class="portfolio-card">
-                    <img src="https://via.placeholder.com/400x250" alt="Project 1">
-                    <div class="p-info">
-                        <h3>E-Commerce Website</h3>
-                    </div>
-                </div>
-                <div class="portfolio-card">
-                    <img src="https://via.placeholder.com/400x250" alt="Project 2">
-                    <div class="p-info">
-                        <h3>Corporate Agency Site</h3>
-                    </div>
-                </div>
-                <div class="portfolio-card">
-                    <img src="https://via.placeholder.com/400x250" alt="Project 3">
-                    <div class="p-info">
-                        <h3>Travel & Blog Platform</h3>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<div class="skills">
+  <div class="skills-grid">
+    <div class="skill-card reveal" tabindex="0">
+      <div class="skill-icon" style="background:#21759B;">WP</div>
+      <div class="skill-name">WordPress</div>
+      <div class="skill-pct">98%</div>
+    </div>
+    <div class="skill-card reveal" tabindex="0">
+      <div class="skill-icon" style="background:#777BB4;">PHP</div>
+      <div class="skill-name">PHP</div>
+      <div class="skill-pct">92%</div>
+    </div>
+    <div class="skill-card reveal" tabindex="0">
+      <div class="skill-icon" style="background:#96588A;">Elm</div>
+      <div class="skill-name">Elementor</div>
+      <div class="skill-pct">95%</div>
+    </div>
+    <div class="skill-card reveal" tabindex="0">
+      <div class="skill-icon" style="background:#7F54B3;">WC</div>
+      <div class="skill-name">WooCommerce</div>
+      <div class="skill-pct">90%</div>
+    </div>
+    <div class="skill-card reveal" tabindex="0">
+      <div class="skill-icon" style="background:#00618A;">SQL</div>
+      <div class="skill-name">MySQL</div>
+      <div class="skill-pct">85%</div>
+    </div>
+    <div class="skill-card reveal" tabindex="0">
+      <div class="skill-icon" style="background:#F24E1E;">Fg</div>
+      <div class="skill-name">Figma</div>
+      <div class="skill-pct">80%</div>
+    </div>
+  </div>
+</div>
 
-    <!-- About Me Section -->
-    <section id="about" class="about">
-        <div class="container about-container">
-            <div class="about-img-box">
-                <img src="https://via.placeholder.com/300x400" alt="Salah Uddin" class="about-img">
-            </div>
-            <div class="about-text">
-                <span class="bg-text-left">ABOUT ME</span>
-                <h2>About Mohammad Salah Uddin</h2>
-                <p>I am a dedicated WordPress Developer with expertise in building clean, responsive, and SEO-friendly sites. I focus on delivering exceptional user experiences through solid code.</p>
-                
-                <!-- Progress Bars -->
-                <div class="skills">
-                    <div class="skill-bar">
-                        <div class="skill-info"><span>WordPress Development</span> <span>95%</span></div>
-                        <div class="bar-bg"><div class="bar-fill" style="width: 95%;"></div></div>
-                    </div>
-                    <div class="skill-bar">
-                        <div class="skill-info"><span>UI/UX & Elementor</span> <span>90%</span></div>
-                        <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<section class="section" id="services">
+  <div class="section-tag">What I Do</div>
+  <h2 class="section-title reveal">Services</h2>
+  <p class="section-sub reveal">End-to-end WordPress work, from first build to ongoing upkeep.</p>
 
-        <!-- Counter Banner -->
-        <div class="container">
-            <div class="counter-banner">
-                <div class="counter-item"><h3>20+</h3><p>Happy Clients</p></div>
-                <div class="counter-item"><h3>50+</h3><p>Project Complete</p></div>
-                <div class="counter-item"><h3>15+</h3><p>Countries Work</p></div>
-            </div>
-        </div>
-    </section>
+  <div class="services-grid">
+    <div class="service-card reveal" tabindex="0">
+      <div class="service-icon">WP</div>
+      <div class="service-name">Custom Theme Development</div>
+      <div class="service-desc">Hand-coded themes built for your design files — no bloated page builders, just clean, fast markup.</div>
+    </div>
+    <div class="service-card reveal" tabindex="0">
+      <div class="service-icon">WC</div>
+      <div class="service-name">WooCommerce Stores</div>
+      <div class="service-desc">Storefronts, subscriptions, and custom checkout flows built to convert and easy to manage.</div>
+    </div>
+    <div class="service-card reveal" tabindex="0">
+      <div class="service-icon">PL</div>
+      <div class="service-name">Plugin Development</div>
+      <div class="service-desc">Custom plugins for the exact feature you need, without stacking on bloated third-party tools.</div>
+    </div>
+    <div class="service-card reveal" tabindex="0">
+      <div class="service-icon">PF</div>
+      <div class="service-name">Speed &amp; Performance</div>
+      <div class="service-desc">Caching, image and database optimization, and hosting tuning to get real-world load times down.</div>
+    </div>
+    <div class="service-card reveal" tabindex="0">
+      <div class="service-icon">MT</div>
+      <div class="service-name">Maintenance &amp; Support</div>
+      <div class="service-desc">Ongoing updates, backups, and security monitoring so your site keeps running without surprises.</div>
+    </div>
+    <div class="service-card reveal" tabindex="0">
+      <div class="service-icon">SEO</div>
+      <div class="service-name">On-Page SEO Setup</div>
+      <div class="service-desc">Technical SEO foundations — schema, sitemaps, and page speed — set up correctly from day one.</div>
+    </div>
+  </div>
+</section>
 
-    <!-- Contact CTA Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="contact-banner">
-                <div class="cta-content">
-                    <h2>Let's Build Something Great Together</h2>
-                    <p>Connect with me for project discussion and quotes.</p>
-                    <a href="mailto:your-email@example.com" class="btn-main">Contact Me</a>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="section" id="blog">
+  <div class="section-tag">Writing</div>
+  <h2 class="section-title reveal">From the Blog</h2>
+  <p class="section-sub reveal">Notes on WordPress development, performance, and running a freelance practice.</p>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-logo">MS.</div>
-            <p>MOHAMMAD SALAH UDDIN</p>
-            <span class="subtitle">Professional WordPress Developer</span>
-            <p class="copy">&copy; 2026 All Rights Reserved.</p>
-        </div>
-    </footer>
+  <div class="blog-grid">
+    <a class="blog-card reveal" href="#" aria-label="Read: Cutting a WooCommerce Store's Load Time in Half">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,var(--teal),var(--teal-dark));"></div>
+      <div class="blog-body">
+        <div class="blog-date">Performance · Jun 2026</div>
+        <div class="blog-title">Cutting a WooCommerce Store's Load Time in Half</div>
+        <div class="blog-desc">A practical breakdown of the caching and image changes that made the biggest difference.</div>
+        <span class="blog-link">Read more →</span>
+      </div>
+    </a>
+    <a class="blog-card reveal" href="#" aria-label="Read: Custom Themes vs. Page Builders">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,var(--gold),var(--teal));"></div>
+      <div class="blog-body">
+        <div class="blog-date">Development · May 2026</div>
+        <div class="blog-title">Custom Themes vs. Page Builders: What I Tell Clients</div>
+        <div class="blog-desc">When a hand-coded theme is worth it, and when a builder genuinely is the better call.</div>
+        <span class="blog-link">Read more →</span>
+      </div>
+    </a>
+    <a class="blog-card reveal" href="#" aria-label="Read: How I Scope a WordPress Project Before Quoting">
+      <div class="blog-thumb" style="background:linear-gradient(135deg,var(--teal-dark),var(--gold-dark));"></div>
+      <div class="blog-body">
+        <div class="blog-date">Freelancing · Apr 2026</div>
+        <div class="blog-title">How I Scope a WordPress Project Before Quoting</div>
+        <div class="blog-desc">The questions I ask every client up front to avoid scope creep later.</div>
+        <span class="blog-link">Read more →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-tag">About Me</div>
+  <div class="about-grid">
+    <div>
+      <h2 class="section-title reveal">Building fast, maintainable WordPress sites for six years running.</h2>
+      <p class="section-sub reveal">I specialize in custom WordPress themes and plugins, WooCommerce storefronts, and performance tuning — turning design files into sites that load fast and are easy for clients to manage themselves.</p>
+    </div>
+    <div class="about-list reveal">
+      <div class="about-row"><span>Based in</span><span>Dhaka, Bangladesh</span></div>
+      <div class="about-row"><span>Specialty</span><span>Custom Themes &amp; WooCommerce</span></div>
+      <div class="about-row"><span>Availability</span><span>Open for freelance</span></div>
+      <div class="about-row"><span>Turnaround</span><span>2–4 weeks avg.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="section-tag">Portfolio</div>
+  <h2 class="section-title reveal">My Latest Projects</h2>
+  <p class="section-sub reveal">A few recent builds — custom themes, storefronts, and membership sites.</p>
+
+  <div class="projects-grid">
+    <a class="project-card reveal" href="#" aria-label="View Coastline Goods case study">
+      <div class="project-thumb" style="background:linear-gradient(135deg,var(--teal),var(--gold-dark));"></div>
+      <div class="project-body">
+        <div class="project-cat">WooCommerce</div>
+        <div class="project-name">Coastline Goods — Storefront</div>
+        <div class="project-desc">Custom WooCommerce build with a hand-built checkout flow and subscription products.</div>
+        <span class="project-link">View case study →</span>
+      </div>
+    </a>
+    <a class="project-card reveal" href="#" aria-label="View Larkspur Studio case study">
+      <div class="project-thumb" style="background:linear-gradient(135deg,var(--gold),var(--teal-dark));"></div>
+      <div class="project-body">
+        <div class="project-cat">Custom Theme</div>
+        <div class="project-name">Larkspur Studio — Landing Page</div>
+        <div class="project-desc">Lightweight custom theme built for speed, with an editable Gutenberg block library.</div>
+        <span class="project-link">View case study →</span>
+      </div>
+    </a>
+    <a class="project-card reveal" href="#" aria-label="View The Field Guide case study">
+      <div class="project-thumb" style="background:linear-gradient(135deg,var(--teal-dark),var(--teal));"></div>
+      <div class="project-body">
+        <div class="project-cat">Membership</div>
+        <div class="project-name">The Field Guide — Membership Portal</div>
+        <div class="project-desc">Gated content site with tiered memberships and a custom student dashboard.</div>
+        <span class="project-link">View case study →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<div class="contact" id="contact">
+  <h2>Let's build your next WordPress site.</h2>
+  <p>Available for freelance projects — custom themes, WooCommerce stores, and site speed-ups.</p>
+  <a class="contact-btn" href="mailto:hello@salahuddin.dev">Get in touch</a>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Mohammad Salah Uddin</div>
+      <p class="footer-desc">WordPress developer building custom themes, WooCommerce stores, and fast, maintainable sites.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#blog">Blog</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#services">Custom Themes</a>
+      <a href="#services">WooCommerce</a>
+      <a href="#services">Maintenance</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="mailto:hello@salahuddin.dev">hello@salahuddin.dev</a>
+      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Mohammad Salah Uddin. All rights reserved.</div>
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold:0.15 });
+  revealEls.forEach(el=>io.observe(el));
+</script>
 
 </body>
 </html>
